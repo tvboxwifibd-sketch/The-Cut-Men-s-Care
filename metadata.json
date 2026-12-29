@@ -1,0 +1,8 @@
+{
+  "name": "Remix The Cut Men\u0027s Care - Salon Management \u0026 Client Database",
+  "description": "Bilingual salon management system and client database for The Cut Men\u0027s Care barber shop, featuring billing, packages, stylist performance tracking, and Google Sheets export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
