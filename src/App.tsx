@@ -4,6 +4,7 @@
  */
 
 import React, { useState, useEffect, useMemo } from 'react';
+import { SpeedInsights } from '@vercel/speed-insights/react';
 import { Language, VisitRecord, ServicePackage, Stylist, Client, AuthUser } from './types';
 import { initialPackages, initialStylists, initialVisitRecords, deriveClientsFromRecords } from './data/initialData';
 import { Navbar } from './components/Navbar';
@@ -380,6 +381,9 @@ export default function App() {
           onRestoreBackup={handleRestoreBackup}
         />
       )}
+
+      {/* Vercel Speed Insights */}
+      <SpeedInsights />
 
     </div>
   );
